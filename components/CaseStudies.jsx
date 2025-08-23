@@ -18,7 +18,7 @@ export default function CaseStudiesSection({ caseStudies }) {
   //     .then(data => setCaseStudies(data));
   // }, []);
   return (
-    <section id="case-studies" className="py-20 px-12 bg-white text-white">
+    <section id="case-studies" className="py-20 px-6 md:px-12 bg-white text-white">
       {/* <div className="text-center mb-12">
         <h2 className="text-4xl font-extrabold">
           Case Studies: Businesses on <span className="text-[#FFD700]">AI Steroids</span>
@@ -49,7 +49,7 @@ export default function CaseStudiesSection({ caseStudies }) {
             </div>
 
             {/* Content */}
-            <div className="lg:w-1/2 p-8 flex flex-col justify-center ">
+            <div className="lg:w-1/2 p-4 md:p-8 flex flex-col justify-center ">
               <h3 className="text-2xl font-bold mb-4 text-yellow-400">{caseItem.title}</h3>
               <p className="mb-2">
                 <span className="font-semibold text-yellow-400">Problem: </span>{caseItem.problem}
