@@ -1,0 +1,59 @@
+[
+  {
+    "id": "1",
+    "title": "E-commerce Growth",
+    "subtitle": "From slow sales to 2x revenue in 3 months with AI.",
+    "problem": "Lost sales due to slow customer support and long response times, frustrating customers and lowering conversions.",
+    "clientQuote": "We were losing customers daily. AI saved us and turned things around fast!",
+    "aiInjection": "We implemented a 24/7 AI-powered chatbot with predictive response, reducing wait times to under 3 seconds and improving customer satisfaction.",
+    "results": {
+      "before": "Average response time: 2 hours. Customer churn increasing by 15%.",
+      "after": "Response time: 3 seconds. Revenue doubled within 3 months.",
+      "metrics": {
+        "responseTimeReduction": "99%",
+        "revenueGrowth": "200%",
+        "customerSatisfaction": "95%"
+      }
+    },
+    "image": "/ecom-growth.png",
+    "link": "/portfolio/e-commerce-growth"
+  },
+  {
+    "id": "2",
+    "title": "Retail Optimization",
+    "subtitle": "Cut stockouts by 80% with AI-driven predictions.",
+    "problem": "Frequent stockouts and overstocking led to lost sales and wasted resources.",
+    "clientQuote": "Before AI, we were always guessing inventory. Now, it's a science.",
+    "aiInjection": "We deployed an AI-driven inventory prediction system that automates restocking decisions based on real-time demand forecasting.",
+    "results": {
+      "before": "Stockouts every week. Overstocking losses of 10%.",
+      "after": "Stockouts reduced by 80%. Inventory efficiency improved drastically.",
+      "metrics": {
+        "stockoutReduction": "80%",
+        "wasteReduction": "60%",
+        "supplyChainEfficiency": "90%"
+      }
+    },
+    "image": "/case2.jpg",
+    "link": "/portfolio/retail-optimization"
+  },
+  {
+    "id": "3",
+    "title": "Marketing Boost",
+    "subtitle": "3x more leads through AI-powered ad optimization.",
+    "problem": "Ad campaigns were costly and generated low conversions.",
+    "clientQuote": "AI finally helped us target the right customers at the right time.",
+    "aiInjection": "We used AI-driven targeting and automated optimization to refine audiences and boost ad ROI.",
+    "results": {
+      "before": "Campaign ROI at 1.2x. Lead conversion 5%.",
+      "after": "Campaign ROI at 3.5x. Lead conversion 15%.",
+      "metrics": {
+        "leadConversionGrowth": "200%",
+        "adSpendEfficiency": "3x",
+        "roiImprovement": "190%"
+      }
+    },
+    "image": "/case3.jpg",
+    "link": "/portfolio/marketing-boost"
+  }
+]

@@ -1,26 +1,51 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+*{
+  box-sizing: border-box;
+}
+.color-primary{
+  background-color: #333;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  .font-anton {
+    font-family: 'Anton', sans-serif;
+  }
+  h2{
+    font-family:'lato';
+  }
+  p{
+    font-family: 'inter';
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+
+
+
+
+
+@keyframes sweep {
+  0%   { transform: translateX(-10%) translateY(-10%) rotate(12deg); opacity: .8; }
+  50%  { transform: translateX(10%) translateY(10%)  rotate(12deg); opacity: .4; }
+  100% { transform: translateX(-10%) translateY(-10%) rotate(12deg); opacity: .8; }
+}
+@keyframes sweep-delayed {
+  0%   { transform: translateX(10%) translateY(-10%) rotate(-12deg); opacity: .7; }
+  50%  { transform: translateX(-10%) translateY(10%)  rotate(-12deg); opacity: .35; }
+  100% { transform: translateX(10%) translateY(-10%) rotate(-12deg); opacity: .7; }
+}
+.animate-sweep { animation: sweep 8s linear infinite; }
+.animate-sweep-delayed { animation: sweep-delayed 10s linear infinite; }
+
+@keyframes glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 10px #FFD700) drop-shadow(0 0 20px #FFD700);
+  }
+  50% {
+    filter: drop-shadow(0 0 20px #FFD700) drop-shadow(0 0 40px #FFD700);
+  }
+}
+
+.glow-animate {
+  animation: glow 2s infinite ease-in-out;
 }
